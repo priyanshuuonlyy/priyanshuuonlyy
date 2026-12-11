@@ -1,7 +1,7 @@
 # Priyanshu Deshlan
 
 **AI-Assisted Builder & L2 Technical Problem Solver | BCA Data Science**  
-📍 Bijnor, Uttar Pradesh, India · 🌐 Open to 100% Remote / Global Roles · ✉️ [priyanshuonly@gmail.com](mailto:priyanshuonly@gmail.com)
+📍 Gurugram, Haryana, India · 🌐 Open to 100% Remote / Global Roles · ✉️ [priyanshuuonlyy@gmail.com](mailto:priyanshuuonlyy@gmail.com)
 
 > Turning production failure patterns from fintech payments and global e-commerce ops into resilient, fast-shipping software through AI-native engineering workflows.
 
@@ -53,7 +53,7 @@ Most junior builders only see happy-path tutorials. My engineering perspective i
 
 ## Direct Contact & Collaboration
 
-- **Email:** [priyanshuonly@gmail.com](mailto:priyanshuonly@gmail.com)
+- **Email:** [priyanshuuonlyy@gmail.com](mailto:priyanshuuonlyy@gmail.com)
 - **GitHub:** [github.com/priyanshuuonlyy](https://github.com/priyanshuuonlyy)
 - **Open To:** Remote Technical Support Engineer (L2/L3), Solutions / Forward-Deployed Engineer, and AI Builder / Junior AI Product Engineer roles at remote-first startups.
 
